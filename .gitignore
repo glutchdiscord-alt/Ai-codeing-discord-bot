@@ -1,0 +1,7 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+
+# Temporary files
+temp/
+.env
